@@ -12,6 +12,8 @@
   - [ ] Requires an API change (put details below)
   - [ ] Includes a database or data migration
   - [ ] This PR introduce a breaking / non-backward-compatible change
+  - [ ] Safe to roll back
+  - [ ] Not safe to roll back
 
 ---
 
